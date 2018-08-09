@@ -93,7 +93,7 @@ help.for_each_note(start_beat,length,function(beat,column,notetype,length,pn)
    -- pn is the player number
 end)
 ```
-It is meant for making it easy to add mods that are meant to be dependant on notedata. Remember to pass `pn` to any `xero.add_mod` calls you make.
+It is meant for making it easy to add mods that are dependant on notedata. Remember to pass `pn` to any `xero.add_mod` calls you make.
 ### `help.spline_tool`
 This is a very powerful tool for making notedata-dependent splines. (nITG only)
 * `help.spline_tool(start_beat, length, splinefunction, speedmod, offsetwindow, maxsplinecount)`
