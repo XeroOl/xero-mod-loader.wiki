@@ -31,7 +31,8 @@ This contains the main code that needs to be run every frame. The update command
 Unlike the `xero` library, this library is not global. You can get access to it locally with the following code:
 ```lua
 local help = xero.loadfile('lua/helpers.lua')
- ``` or if X-MOD is in its own folder:
+```
+or if X-MOD is in its own folder:
 ```lua
 local help = xero.loadfile('lua/x-mod/helpers.lua')
 ```
