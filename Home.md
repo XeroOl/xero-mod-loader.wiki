@@ -103,7 +103,10 @@ This is a very powerful tool for making notedata-dependent splines. (nITG only)
   * `speedmod` is an argument where you specify the current xmod value that the game will be running at. If the mod table has a `3x` in it, set `speedmod` to `3`. The default value of this is `1` if it is left nil.
   * `offsetwindow` is the window around an arrow that will be used to hold the arrow in place. If this number is too low, arrow positions may be inprecise, and may cause the arrow to shake. If this number is too high, splines might not apply properly. The correct value for this may vary depending on the speedmod and on the BPM of the song. The default value of this is 20 if it is left nil.
   *  `maxsplinecount` is the number of splines per property that will be applied before the table stops. If it is too low, splines may not apply properly, and if it is too high, you may see a performance drop. The default value is 38 if it is left nil. nITG doesn't support anything above 40. If you have performance issues, try lowering this value.
+
+
 `splinefunction` is expected to return a table that looks something like this: `{X = <value>, Y = <value>}`. You don't need to only use `X` and `Y`; any spline-able property will be accepted.
+
 Here's an example use:
 ```lua
 xero.add_mod(30,58,'*9999 stealthpastreceptors, *9999 -100 drawsizeback, *9999 50 reverse')
