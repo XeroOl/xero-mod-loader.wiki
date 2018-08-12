@@ -42,7 +42,7 @@ This is useful for interpolating values.
 * `help.interpolate(start_value, end_value, amount)`
   * When `amount` is at 0, `help.interpolate` will output `start_value`. When `amount` is at 1, `help.interpolate` will output `end_value`. At any value in-between, the output will be linearly interpolated.
 ### Ease functions
-These are functions that help animate values if you don't want instant transitions. Right now, there is no ease tool, so these are sort of just there for if you prefer composing/combining existing functions more than coming up with your own. I'm not going to put much explanation until I re-add built-in support for eases. You can always look in `helpers.lua` for the equations and graph them with your favorite graphing calculator to see what they look like. This is the one time I will claim that code can document itself.
+These are functions that help animate values if you don't want instant transitions. They can be used as arguments for `xero.ease`. They are short functions that create a unique animated look. As well as working as arguments in `xero.ease`, they also are convenient functions for doing other animations if you prefer composing existing functions over creating your own.
 * `help.linear(x)`
   * This is a linear ease
 * `help.cubic(x)`
@@ -77,8 +77,18 @@ These are functions that help animate values if you don't want instant transitio
   * Just don't
 * `help.inverse(x)`
   * Looks a lot like a 1/x graph, but rescaled so it is 0 at x=0, undefined at x=1/2, and 0 at x=1
+### `help.ease`
+Eases are for making smooth transitions between values. Sometimes, you want something to move smoothly. Using `help.ease`, you can easily make something move smoothly. It works by changing the percentage a mod is applied at every frame.
+* `help.ease(start_beat, length, myease , startpercent, endpercent, mod, [playernum])`
+  * At the `start_beat`, the mod will transition smoothly from `startpercent` to `endpercent` according to `myease`. You can put an optional player number to apply the mod to a specific player.
+* `help.ease(start_beat, length, sustainlength, myease , startpercent, endpercent, mod, [playernum])`
+  * Works just as before, but where the mod stays at `endpercent` for `sustainlength` after the transition is finished. 
+* `help.ease(start_beat, length, myease, {{startpercent1, endpercent1, mod1}, {startpercent2, endpercent2, mod2}, ... }, [playernum])`
+  * If you want more than one mod to be eased at the same time, then you can pass in a table in this format.
+* `help.ease(start_beat, length, sustainlength, myease , {{startpercent1, endpercent1, mod1}, {startpercent2, endpercent2, mod2}, ... }, [playernum])`
+  * The table format also works with a sustainlength
 ### Advanced Ease Functions and Ease Builders
-So these are still a work in progress and are not very useful because there is no easy way to do ease things yet, so I'll leave it undocumented for now. You aren't missing much as of now.
+So these are still a work in progress and are not very useful as of now, but in the future, I'm considering having ways to combine eases together.
 ### `help.for_each_plr`
 This is designed to be used when you want to add something that affects both players (ie tweens) to the mod table. It pretty much is a shortcut for `for i,v in pairs(xero.plr) do --[[stuff]] end`.
 ### `help.for_each_note`
