@@ -1,6 +1,6 @@
-# X-MOD Wiki
-This is the X-MOD wiki.
-X-MOD is meant to be able to be used as a standalone mod table reader, or an add-on to an existing mod table reader.
+#  XeroOl's Mod Loader Wiki
+This is the XeroOl's Mod Loader wiki.
+XeroOl's Mod Loader is meant to be able to be used as a standalone mod table reader, or an add-on to an existing mod table reader.
 ## The `xero` Library
 At beat 0, before `mods.lua` is loaded, the `xero` library becomes accessible globally. However, it is recommended to use it in `mods.lua` if possible.
 ### `xero.add_mod`
@@ -26,7 +26,7 @@ for pn, Player in pairs(xero.plr) do
 end
 ```
 ### `xero.update_command`
-This contains the main code that needs to be run every frame. The update command parses the mod table to apply the effects at the correct time. If you are using X-MOD as a standalone, you don't need to use this at all, because it is already being called every frame. It can be called as `xero.update_command()` or `xero.update_command(true)`. Calling it with a value of `true` will tell the update command not to clear all mods every frame before adding currently active mods from the table.
+This contains the main code that needs to be run every frame. The update command parses the mod table to apply the effects at the correct time. If you are using XeroOl's Mod Loader as a standalone, you don't need to use this at all, because it is already being called every frame. It can be called as `xero.update_command()` or `xero.update_command(true)`. Calling it with a value of `true` will tell the update command not to clear all mods every frame before adding currently active mods from the table.
 ## The `help` Library
 Unlike the `xero` library, this library is not global. You can get access to it locally with the following code:
 ```lua
