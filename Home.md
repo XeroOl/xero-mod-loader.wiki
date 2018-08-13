@@ -26,15 +26,11 @@ for pn, Player in pairs(xero.plr) do
 end
 ```
 ### `xero.update_command`
-This contains the main code that needs to be run every frame. The update command parses the mod table to apply the effects at the correct time. If you are using X-MOD as a standalone, you don't need to use this at all, because it is already being called every frame. It can be called as `xero.update_command()` or `xero.update_command('clearall')`. Calling it with clearall will tell the update command to clear all mods every frame before adding currently active mods from the table.
+This contains the main code that needs to be run every frame. The update command parses the mod table to apply the effects at the correct time. If you are using X-MOD as a standalone, you don't need to use this at all, because it is already being called every frame. It can be called as `xero.update_command()` or `xero.update_command(true)`. Calling it with a value of `true` will tell the update command not to clear all mods every frame before adding currently active mods from the table.
 ## The `help` Library
 Unlike the `xero` library, this library is not global. You can get access to it locally with the following code:
 ```lua
-local help = xero.loadfile('lua/helpers.lua')
-```
-or if X-MOD is in its own folder:
-```lua
-local help = xero.loadfile('lua/x-mod/helpers.lua')
+local help = xero.loadfile('lua/xero/helpers.lua')
 ```
 It is recommended to only use this code in `mods.lua`.
 ### `help.interpolate`
