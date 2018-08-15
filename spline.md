@@ -1,3 +1,8 @@
+## The `spline` Library
+The `spline` library is useful for using splines, a NITG-only feature that gives more control over the path that the arrows take. As this feature is NITG-only, the functions in this library will crash unless run in NITG. This library can be accessed by using the following code:
+```lua
+local spline = xero.loadfile('lua/xero/helpers/spline.lua')
+```
 ### `spline.spline_tool`
 This is a very powerful tool for making notedata-dependent splines. (nITG only)
 * `spline.spline_tool(start_beat, length, splinefunction, speedmod, offsetwindow, maxsplinecount)`
