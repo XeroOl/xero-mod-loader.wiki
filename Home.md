@@ -74,7 +74,7 @@ These are functions that help animate values if you don't want instant transitio
 * `help.inverse(x)`
   * Looks a lot like a 1/x graph, but rescaled so it is 0 at x=0, undefined at x=1/2, and 0 at x=1
 ### `help.ease`
-Eases are for making smooth transitions between values. Sometimes, you want something to move smoothly. Using `help.ease`, you can easily make something move smoothly. It works by changing the percentage a mod is applied at every frame.
+Eases are for making smooth transitions between values. Sometimes, you want something to move smoothly. Using `help.ease`, you can easily make something move smoothly. It works by changing the percentage a mod is applied at every frame. You can use any of the eases described above, any eases you make yourself, and most eases from other templates.
 * `help.ease(start_beat, length, myease , startpercent, endpercent, mod, [playernum])`
   * At the `start_beat`, the mod will transition smoothly from `startpercent` to `endpercent` according to `myease`. You can put an optional player number to apply the mod to a specific player.
 * `help.ease(start_beat, length, sustainlength, myease , startpercent, endpercent, mod, [playernum])`
