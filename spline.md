@@ -1,5 +1,5 @@
 ## The `spline` Library
-The `spline` library is useful for using splines, a NITG-only feature that gives more control over the path that the arrows take. *The functions in this library should only be run in NITG.* This library can be accessed by using the following code:
+The `spline` library is useful for using splines, a NITG-only feature that gives more control over the path that the arrows take. *The functions in this library should only be run in NITG!* This library can be accessed by using the following code:
 ```lua
 local spline = xero.loadfile('lua/xero/helpers/spline.lua')
 ```
