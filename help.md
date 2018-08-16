@@ -3,10 +3,6 @@ The `help` library is for helpful functions that don't fit into other libraries.
 ```lua
 local help = xero.loadfile('lua/xero/helpers/helpers.lua')
 ```
-### `help.interpolate`
-This is useful for interpolating values.
-* `help.interpolate(start_value, end_value, amount)`
-  * When `amount` is at 0, `help.interpolate` will output `start_value`. When `amount` is at 1, `help.interpolate` will output `end_value`. At any value in-between, the output will be linearly interpolated.
 ### `help.for_each_plr`
 This is designed to be used when you want to add something that affects both players (ie tweens) to the mod table. It pretty much is a shortcut for `for i,v in pairs(xero.plr) do --[[stuff]] end`.
 ### `help.for_each_note`
