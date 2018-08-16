@@ -3,6 +3,10 @@ The `ease` library is for making eased mods. This library can be accessed by usi
 ```lua
 local ease = xero.loadfile('lua/xero/helpers/ease.lua')
 ```
+### `ease.interpolate`
+This is useful for interpolating values.
+* `ease.interpolate(start_value, end_value, amount)`
+  * When `amount` is at 0, `ease.interpolate` will output `start_value`. When `amount` is at 1, `help.interpolate` will output `end_value`. At any value in-between, the output will be linearly interpolated.
 ### `ease.ease`
 Eases are for making smooth transitions between values. Sometimes, you want something to move smoothly. Using `ease.ease`, you can easily make something move smoothly. It works by changing the percentage a mod is applied at every frame. You can use any of the eases described above, any eases you make yourself, and most eases from other templates.
 * `ease.ease(start_beat, length, myease , startpercent, endpercent, mod, [playernum])`
