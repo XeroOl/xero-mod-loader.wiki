@@ -17,6 +17,11 @@ Eases are for making smooth transitions between values. Sometimes, you want some
   * If you want more than one mod to be eased at the same time, then you can pass in a table in this format.
 * `ease.ease(start_beat, length, sustainlength, myease , {{startpercent1, endpercent1, mod1}, {startpercent2, endpercent2, mod2}, ... }, [playernum])`
   * The table format also works with a sustainlength
+Here are some examples you can try out:
+* `ease.ease(1,1,ease.cubic,0,360,'rotationz')`
+* `ease.ease(1,1,1,ease.cubic,0,360,'rotationz')`
+* `ease.ease(1,1,ease.cubic,{{0,360,'rotationz'},{628,0,'confusionoffset'}})`
+* `ease.ease(1,1,1,ease.cubic,{{0,360,'rotationz'},{628,0,'confusionoffset'}})`
 ### Ease functions
 These are functions that help animate values if you don't want instant transitions. They can be used as arguments for `ease.ease`. They are short functions that create a unique animated look. As well as working as arguments in `ease.ease`, they also are convenient functions for doing other animations if you prefer composing existing functions over creating your own.
 * `ease.linear(x)`
